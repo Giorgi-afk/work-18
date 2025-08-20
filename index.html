@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8" />
+<title>პროდუქტების მენიუ</title>
+<style>
+  body { font-family: Arial, sans-serif; }
+  #loading { font-weight: bold; font-size: 1.2em; }
+  #products { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .product { border: 1px solid #ccc; padding: 10px; width: 200px; text-align: center; }
+  .product img { max-width: 100%; height: auto; }
+  #filterInput { margin-bottom: 20px; padding: 5px; width: 200px; }
+  h1 { text-align: center;}
+  
+</style>
+</head>
+<body>
+<h1>პროდუქტები<br>
+
+<input type="text" id="filterInput" placeholder="პროდუქტის სახელი..." />
+<div id="loading">Loading...</div>
+</h1>
+
+<div id="products"></div>
+
+<script src="index.js">
+
+</script>
+</body>
+</html>
